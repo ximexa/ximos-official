@@ -1,4 +1,5 @@
 # Ximos Official Repository 🎃
+<meta name="google-site-verification" content="-dGdvAYrGiG0qd5-RZZpm1hwWjEeKw6V24C6Cay7yQE" />
 
 [![Official Website](https://img.shields.io/badge/Website-ximosapp.com-blue?style=for-the-badge&logo=google-chrome)](https://ximosapp.com)
 [![Parent App](https://img.shields.io/badge/Parent_App-Ximos_v1.0.9-brightgreen?style=for-the-badge&logo=android)](https://ximosapp.com/app/ximos)
